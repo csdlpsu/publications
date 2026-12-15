@@ -1,17 +1,31 @@
 {
   "profileUrl": "https://scholar.google.com/citations?hl=en&user=bRzhctsAAAAJ",
-  "lastSynced": "2026-12-07",
+  "lastSynced": "2026-12-15",
   "author": "A Renganathan",
   "publications": [
     {
-      "title": "Learning What to Evaluate: Correlation-Aware Decoupling for Multiobjective Bayesian Optimization",
+      "title": "Multiobjective Aerodynamic DesignOptimization Across Operating Conditions with Decoupled Evaluations",
+      "authors": "P Bachman, A Renganathan",
+      "venue": "arXiv preprint arXiv:2612.11151, 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.11151"
+    },
+    {
+      "title": "Actively Learned Residual Manifold Surrogates of Coupled Multidisciplinary Systems",
+      "authors": "K Yuan, A Renganathan",
+      "venue": "arXiv preprint arXiv:2612.11162, 2026",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.11162"
+    },
+    {
+      "title": "Learning what to evaluate: Correlation-aware decoupling for multiobjective bayesian optimization",
       "authors": "A Renganathan, P Bachman",
       "venue": "arXiv preprint arXiv:2609.32632, 2026",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.32632"
     },
     {
-      "title": "qPOTS: A Python Package for Sample-efficient Batch Constrained Multiobjective Bayesian Optimization",
+      "title": "qpots: A python package for sample-efficient batch constrained multiobjective bayesian optimization",
       "authors": "A Renganathan, PE Bachman, KE Carlson",
       "venue": "Journal of Open Source Software 11 (125), 10867, 2026",
       "year": "2026",
@@ -56,20 +70,6 @@
       "title": "Adaptive Multitask Gaussian Process Surrogate Models for Supersonic Fluid-Structure Interactions",
       "authors": "S Adhikary, V Narayanaswamy, A Renganathan",
       "venue": "AIAA AVIATION 2026 Forum, 4781, 2026",
-      "year": "2026",
-      "url": ""
-    },
-    {
-      "title": "A Bayesian Approach to Multiobjective Aerodynamic Shape Optimization",
-      "authors": "P Bachman, K Carlson, A Renganathan",
-      "venue": "AIAA SCITECH 2026 Forum, 0367, 2026",
-      "year": "2026",
-      "url": ""
-    },
-    {
-      "title": "An Efficient Parametric Reduced Basis Method to Emulate Fluid Flow with Shocks",
-      "authors": "M Bilal, K Sethunarayanan, A Renganathan",
-      "venue": "AIAA SCITECH 2026 Forum, 2404, 2026",
       "year": "2026",
       "url": ""
     }
